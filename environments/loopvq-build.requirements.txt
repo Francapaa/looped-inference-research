@@ -1,0 +1,10 @@
+# LoopVQ codebook calibration environment (Python 3.11)
+# Source: implementations/LoopVQ/setup_envs.sh at d5d58c83fe5bc9a4ce470ae96c69b55f085e2977
+# Installed by scripts/setup_envs.sh. torch==2.8.0+cu128 is installed separately first.
+transformers==4.56.2
+accelerate
+datasets
+pandas
+pyarrow
+networkx
+safetensors

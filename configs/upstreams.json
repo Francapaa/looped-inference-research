@@ -1,0 +1,69 @@
+{
+  "captured_at_utc": "2026-12-18",
+  "repositories": {
+    "LoopCD": {
+      "url": "https://github.com/byeonghoyu/LoopCD",
+      "path": "implementations/LoopCD",
+      "commit": "49a18d992785208ab171ad442bd5e29f04a71354",
+      "commit_date": "2026-10-16T08:01:28+00:00",
+      "commit_subject": "Add citation to README",
+      "license": null,
+      "license_note": "No LICENSE file and GitHub API reports no recognized license. Treat as all rights reserved; do not redistribute or copy upstream code without author permission."
+    },
+    "LoopVQ": {
+      "url": "https://github.com/mscheong01/LoopVQ",
+      "path": "implementations/LoopVQ",
+      "commit": "d5d58c83fe5bc9a4ce470ae96c69b55f085e2977",
+      "commit_date": "2026-11-11T05:42:12+00:00",
+      "commit_subject": "Restore ungroup_after_decode used by codebook fine-tuning",
+      "license": "Apache-2.0",
+      "license_note": "LICENSE and NOTICE included. Contains an SGLang fork (Apache-2.0, based on c554dc5c64b661f2c53225b03a76359eaddc39e4), TaSQ-derived code (Apache-2.0), and LongBench prompts/metrics (MIT)."
+    }
+  },
+  "model": {
+    "repo_id": "ByteDance/Ouro-1.4B",
+    "revision": "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+    "last_modified_utc": "2026-01-18T20:38:56+00:00",
+    "gated": false,
+    "private": false,
+    "license": "Apache-2.0 (declared in model card/tags; no standalone LICENSE file at this revision)",
+    "usage_note": "Model card says intended for research purposes only and provided as-is without production warranties.",
+    "architecture": "OuroForCausalLM",
+    "parameters": "1.4B",
+    "hidden_size": 2048,
+    "num_hidden_layers": 24,
+    "num_attention_heads": 16,
+    "num_key_value_heads": 16,
+    "head_dim": 128,
+    "vocab_size": 49152,
+    "total_ut_steps": 4,
+    "early_exit_threshold_default": 1.0,
+    "torch_dtype": "bfloat16",
+    "model_safetensors_bytes": 2869336434,
+    "recommended_transformers": "4.54.1 (model card asks for transformers<4.56.0)"
+  },
+  "datasets": {
+    "gsm8k": {
+      "repo_id": "openai/gsm8k",
+      "config": "main",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "gated": false
+    },
+    "math500": {
+      "repo_id": "HuggingFaceH4/MATH-500",
+      "revision": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be",
+      "gated": false
+    },
+    "humaneval": {
+      "repo_id": "openai/openai_humaneval",
+      "revision": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+      "gated": false,
+      "note": "LoopCD/LoopVQ load HumanEval+ through evalplus.data.get_human_eval_plus(); evalplus resolves its own dataset snapshot."
+    },
+    "gpqa": {
+      "repo_id": "Idavidrein/gpqa",
+      "gated": true,
+      "note": "Needed only for LoopVQ's default calibration set (GPQA main minus Diamond). Requires accepting access terms and an HF token."
+    }
+  }
+}

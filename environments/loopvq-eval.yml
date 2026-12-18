@@ -1,0 +1,11 @@
+# Reference Conda manifest for the LoopVQ evaluation client (CPU only).
+# Preferred install: scripts/setup_envs.sh (handles the CPU torch index separately).
+# Manual use: cd environments && conda env create -f loopvq-eval.yml.
+name: loopvq-eval
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - -r loopvq-eval.requirements.txt

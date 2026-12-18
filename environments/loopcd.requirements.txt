@@ -1,0 +1,15 @@
+# LoopCD runtime/evaluation environment (Python 3.10)
+# Source: implementations/LoopCD/requirements.txt at 49a18d992785208ab171ad442bd5e29f04a71354
+# Installed by scripts/setup_envs.sh. torch==2.5.1+cu124 is installed separately first.
+transformers==4.54.1
+accelerate>=0.34
+datasets>=2.20
+huggingface-hub>=0.24
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+tqdm>=4.66
+lm-eval[math]==0.4.9.2
+evalplus==0.3.1
+jupyter
+pandas
