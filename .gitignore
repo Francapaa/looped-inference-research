@@ -1,0 +1,18 @@
+# Local model snapshots, HF caches, and host-specific pointer files
+.cache/
+models/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Pinned upstream clones are recreated by scripts/setup_upstreams.sh
+implementations/LoopCD/
+implementations/LoopVQ/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "id": "baseline_ouro14b_gsm8k_official",
+    "method": "baseline",
+    "phase": 6,
+    "description": "Full GSM8K baseline evaluation of Ouro-1.4B with the official LoopCD Ouro driver (ka-mode=full). Requires explicit human approval before execution.",
+    "tags": ["baseline", "gsm8k", "official", "approval-required"]
+  },
+  "seed": 0,
+  "model": {
+    "checkpoint": "ByteDance/Ouro-1.4B",
+    "revision": "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+    "dtype": "bfloat16",
+    "trust_remote_code": true
+  },
+  "data": {
+    "name": "gsm8k",
+    "dataset": "openai/gsm8k",
+    "config": "main",
+    "split": "test",
+    "revision": "740312add88f781978c0658806c59bc2815b9866",
+    "limit": null,
+    "scorer": "official LoopCD loopcd/eval/eval_gsm8k.py (flex and strict)"
+  },
+  "recurrence": {
+    "total_ut_steps": 4,
+    "native_early_exit_threshold": 1.0,
+    "native_early_exit_enabled": false,
+    "external_early_exit": null
+  },
+  "loopcd": {
+    "enabled": false,
+    "k_amateur": null,
+    "k_expert": 4,
+    "lambda_cd": null,
+    "alpha_plaus": null
+  },
+  "loopvq": {
+    "enabled": false,
+    "method": null,
+    "bits_per_element": null,
+    "group_dim": null,
+    "loops_coupled": null,
+    "calibration": null,
+    "fine_tuning": null
+  },
+  "early_exit": {
+    "enabled": false,
+    "mode": null,
+    "threshold": null
+  },
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 256,
+    "stop_strings": ["\n\n", "Q:", "</s>"]
+  },
+  "execution": {
+    "requires_approval": true,
+    "command": [
+      "python",
+      "experiments/baseline/run_upstream_ouro.py",
+      "--model",
+      "{model_path}",
+      "--task",
+      "gsm8k",
+      "--ka-mode",
+      "full",
+      "--max-new-tokens",
+      "256",
+      "--shard-idx",
+      "0",
+      "--shard-count",
+      "1",
+      "--out",
+      "{run_dir}/predictions.json"
+    ],
+    "expected_output": "predictions.json",
+    "output_format": "loopcd_ouro_rows",
+    "timeout_s": 14400
+  }
+}

@@ -1,0 +1,9 @@
+# LoopVQ evaluation client environment (Python 3.10)
+# Source: implementations/LoopVQ/setup_envs.sh at d5d58c83fe5bc9a4ce470ae96c69b55f085e2977
+# torch==2.5.1+cpu is installed separately first from the PyTorch CPU index.
+lm_eval==0.4.9
+transformers==4.53.2
+evalplus==0.3.1
+math-verify==0.9.0
+tenacity
+numpy<2

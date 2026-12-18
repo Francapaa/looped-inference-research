@@ -1,0 +1,10 @@
+# Reference Conda manifest for research analysis and plotting (CPU only).
+# Manual use: cd environments && conda env create -f main.yml.
+name: main
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r main.requirements.txt

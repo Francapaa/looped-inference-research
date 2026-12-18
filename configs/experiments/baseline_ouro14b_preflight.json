@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "id": "baseline_ouro14b_preflight",
+    "method": "baseline",
+    "phase": 4,
+    "description": "Load Ouro-1.4B, verify recurrent cache behavior and one-token greedy generation.",
+    "tags": ["baseline", "preflight", "no-optimization"]
+  },
+  "seed": 0,
+  "model": {
+    "checkpoint": "ByteDance/Ouro-1.4B",
+    "revision": "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+    "dtype": "bfloat16",
+    "trust_remote_code": true
+  },
+  "data": null,
+  "recurrence": {
+    "total_ut_steps": 4,
+    "native_early_exit_threshold": 1.0,
+    "native_early_exit_enabled": false,
+    "external_early_exit": null
+  },
+  "loopcd": {
+    "enabled": false,
+    "k_amateur": null,
+    "k_expert": 4,
+    "lambda_cd": null,
+    "alpha_plaus": null
+  },
+  "loopvq": {
+    "enabled": false,
+    "method": null,
+    "bits_per_element": null,
+    "group_dim": null,
+    "loops_coupled": null,
+    "calibration": null,
+    "fine_tuning": null
+  },
+  "early_exit": {
+    "enabled": false,
+    "mode": null,
+    "threshold": null
+  },
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 1
+  },
+  "execution": {
+    "requires_approval": false,
+    "command": [
+      "python",
+      "experiments/baseline/preflight_ouro.py",
+      "--model-path",
+      "{model_path}",
+      "--out",
+      "{run_dir}/preflight.json"
+    ],
+    "expected_output": "preflight.json",
+    "output_format": "ouro_preflight",
+    "timeout_s": 900
+  }
+}

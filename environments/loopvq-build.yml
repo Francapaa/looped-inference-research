@@ -1,0 +1,11 @@
+# Reference Conda manifest for LoopVQ codebook calibration.
+# Preferred install: scripts/setup_envs.sh (handles the CUDA torch index separately).
+# Manual use: cd environments && conda env create -f loopvq-build.yml.
+name: loopvq-build
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r loopvq-build.requirements.txt

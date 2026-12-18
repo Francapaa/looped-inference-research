@@ -1,0 +1,75 @@
+{
+  "captured_at_utc": "2026-12-18T17:09:40.868567+00:00",
+  "hostname": "Franciscos-Air.fibertel.com.ar",
+  "platform": {
+    "system": "Darwin",
+    "release": "25.6.0",
+    "version": "Darwin Kernel Version 25.6.0: Sat Jul 11 15:26:12 PDT 2026; root:xnu-12377.161.13~4/RELEASE_ARM64_T8142",
+    "machine": "arm64",
+    "mac_ver": "26.6",
+    "linux_distribution": null
+  },
+  "cpu": {
+    "model": "Apple M5",
+    "logical_cores": 10,
+    "architecture": "arm64"
+  },
+  "memory": {
+    "total_bytes": 17179869184,
+    "total_gib": 16.0
+  },
+  "disk": {
+    "path": "/Users/francapaa/orca/workspaces/looped-inference-research/skipjack",
+    "total_bytes": 494332366848,
+    "used_bytes": 206448779264,
+    "free_bytes": 287883587584,
+    "total_gib": 460.38,
+    "free_gib": 268.11
+  },
+  "nvidia": {
+    "available": false,
+    "reason": "nvidia-smi not found",
+    "gpus": []
+  },
+  "torch_runtime": {
+    "torch_version": null,
+    "torch_cuda_version": null,
+    "cuda_available": false,
+    "cuda_device_count": 0,
+    "mps_available": false,
+    "import_error": "ModuleNotFoundError: No module named 'torch'"
+  },
+  "toolchain": {
+    "python": "3.9.6 (default, Oct 19 2026, 19:18:13)  [Clang 21.0.0 (clang-2100.4.1.1)]",
+    "python_executable": "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "git": "git version 2.54.0 (Apple Git-157)",
+    "conda": null,
+    "mamba": null,
+    "uv": "uv 0.13.10 (e3e7c1eac 2026-11-24 aarch64-apple-darwin)",
+    "docker": "Docker version 29.9.3, build 5457199",
+    "hf": null,
+    "huggingface_cli": null,
+    "nvidia_smi": null
+  },
+  "packages": {
+    "torch": null,
+    "transformers": null,
+    "accelerate": null,
+    "datasets": null,
+    "huggingface-hub": null,
+    "safetensors": null,
+    "sglang": null,
+    "loopvq-sglang": null,
+    "lm-eval": null,
+    "evalplus": null,
+    "math-verify": null,
+    "triton": null,
+    "flashinfer-python": null,
+    "wandb": null,
+    "numpy": null,
+    "pandas": null,
+    "pyarrow": null,
+    "jsonschema": null,
+    "PyYAML": null
+  }
+}

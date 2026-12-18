@@ -1,0 +1,12 @@
+# Reference Conda manifest for the LoopCD environment.
+# Preferred install: scripts/setup_envs.sh (handles the CUDA torch index separately).
+# Manual use of this YAML: cd environments && conda env create -f loopcd.yml,
+# then install torch==2.5.1+cu124 from the PyTorch cu124 index first.
+name: loopcd
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - -r loopcd.requirements.txt
